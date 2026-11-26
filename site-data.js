@@ -44,19 +44,19 @@ window.SITE = {
   categories: ["Commercials", "Reels", "Cinematic Edits", "Talking Head Videos", "Wedding Films"],
 
   projects: [
-    { title: "Commercial project title (placeholder)", category: "Commercials",
+    { title: "Commercial project title (COMMERCIAL)", category: "Commercials",
       description: "(placeholder) Describe the project in one or two sentences: the goal, the story and what you edited.",
       role: "(placeholder) e.g. Editor, Colourist", video: "", thumb: "", duration: "" },
-    { title: "Reel project title (placeholder)", category: "Reels",
+    { title: "Reel project title (SOCIAL MEDIA)", category: "Reels",
       description: "(placeholder) Describe the project in one or two sentences.",
       role: "(placeholder) e.g. Editor, Motion titles", video: "", thumb: "", duration: "" },
-    { title: "Cinematic edit title (placeholder)", category: "Cinematic Edits",
+    { title: "Cinematic edit title (CINEMATIC)", category: "Cinematic Edits",
       description: "(placeholder) Describe the project in one or two sentences.",
       role: "(placeholder) e.g. Editor, Colour grade", video: "", thumb: "", duration: "" },
-    { title: "Talking head project title (placeholder)", category: "Talking Head Videos",
+    { title: "Talking head project title (CONTENT CREATOR)", category: "Talking Head Videos",
       description: "(placeholder) Describe the project in one or two sentences.",
-      role: "(placeholder) e.g. Editor, Sound clean-up", video: "https://drive.google.com/file/d/1n_goWA9PZqkxOG-BDVoFvuDXUdnJS853/view?usp=sharing", thumb: "", duration: "" },
-    { title: "Wedding film title (placeholder)", category: "Wedding Films",
+      role: "(placeholder) e.g. Editor, Sound clean-up", video: "", thumb: "", duration: "" },
+    { title: "Wedding film title (WEDDING)", category: "Wedding Films",
       description: "(placeholder) Describe the film in one or two sentences.",
       role: "(placeholder) e.g. Editor, Storyteller", video: "", thumb: "", duration: "" }
   ],
@@ -67,11 +67,11 @@ window.SITE = {
      Leave both empty and a simple decorative graphic is shown instead.
      Best image shape: portrait 9:16 (for example 1080 x 1920). */
   timeline: [
-    { label: "about", image: "", title: "About me", text: "Video editor who turns raw footage into clear, gripping stories.", chips: ["Storytelling", "Pacing", "Clean cuts"] },
+    { label: "about", image: "", title: "About me", text: "Hi myself Uditya , a 18 year old video editor.I started editing out of curiousity now can't watch a movie splitting it into - cinematography, storyline, pacing, color grading and composition.", chips: ["Storytelling", "Pacing", "Clean cuts"] },
     { label: "showreel", title: "Showreel", text: "Watch a quick cut of my best work.", chips: ["Best of"], action: "showreel" },
-    { label: "services", image: "", title: "What I edit", text: "Reels, commercial and cinematic videos, talking-head videos and wedding films.", chips: ["Video editing", "Colour grading", "Sound design"] },
-    { label: "process", image: "", title: "How we work", text: "Brief, rough cut, feedback, then final delivery in the format you need.", chips: ["Brief", "Rough cut", "Feedback", "Delivery"] },
-    { label: "tools", image: "", title: "Tools", text: "The software behind my edits.", chips: ["DaVinci Resolve", "CapCut", "Canva"] },
-    { label: "hello", image: "", title: "Work with me", text: "Tell me about your project and I will reply with a plan and timeline.", chips: ["Email", "Instagram", "Phone"], action: "contact" }
+    { label: "services", image: "", title: "What I edit", text: "I work on different types of content, from short-form social media videos to commercials, cinematic edits and talking-head videos. Each project gets its own style and approach.", chips: ["Commercials", "Talking Head Videos", "Cinematic Edits"] },
+    { label: "process", image: "", title: "How we work", text: "From understanding your idea to delivering the final video, I keep the process simple and straightforward.", chips: ["Brief", "Editing", "Feedback", "Delivery"] },
+    { label: "tools", image: "", title: "Tools", text: "The software behind my edits.", chips: ["DaVinci Resolve", "CapCut", "Claude" "Canva"] },
+    { label: "hello", image: "", title: "Work with me", text: "Have a project in mind? I'm open to working with creators, businesses and brands. Let's discuss your idea and see what we can create together.", chips: ["udityapratimdas@gmail.com", "ig- @b2k.editzzz", "6002492649"], action: "contact" }
   ]
 };
