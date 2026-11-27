@@ -220,8 +220,27 @@ html{scroll-padding-top:4.5rem}
 .abt{gap:2rem 3rem;max-width:64rem}
 @media (max-width:480px){nav b{display:none}nav{justify-content:center}}
 nav{background:rgba(237,237,234,.96)}
-.screen{aspect-ratio:16/9}.screen video{object-fit:contain}
-.screen{aspect-ratio:9/16;height:min(52vh,600px);width:min(100%,calc(min(52vh,600px)*9/16));margin:0 auto}
+.screen{
+  position:relative;
+  margin:0 auto;
+  background:#000;
+}
+
+.screen.portrait{
+  aspect-ratio:9/16;
+  height:min(52vh,600px);
+  width:min(100%,calc(min(52vh,600px)*9/16));
+}
+
+.screen.wide{
+  aspect-ratio:16/9;
+  width:100%;
+  height:auto;
+}
+
+.screen video{
+  object-fit:contain;
+}
 .screen:not(.thumb){background:#000}
 .screen video,.screen iframe{object-fit:contain}
 dialog{max-height:94vh;overflow:auto}
@@ -366,7 +385,11 @@ function mountPlayer(box,u,cls){
     bt.onclick=function(){var p=box.classList.toggle('paused');bt.textContent=p?'▶':'❚❚';bt.setAttribute('aria-label',p?'Play preview':'Pause preview')};box.appendChild(bt);return}
   box.appendChild(e);
 }
-function playVideo(u,cls){ds.innerHTML='';ds.className='screen';mountPlayer(ds,u,cls)}
+function playVideo(u,cls,ratio){
+  ds.innerHTML='';
+  ds.className='screen '+(ratio==='16:9'?'wide':'portrait');
+  mountPlayer(ds,u,cls);
+}
 function clsFor(c){var ci=cats.indexOf(c);return 't'+((ci<0?0:ci)%6+1)}
 function show(t,p,chips,role,go,nav){
   $('#dt').textContent=t||'';$('#dp').textContent=p||'';
@@ -375,7 +398,7 @@ function show(t,p,chips,role,go,nav){
   $('#go').hidden=!go;$('#prev').hidden=$('#next').hidden=!nav;
   if(!dlg.open)dlg.showModal();
 }
-function openProject(i){idx=(i+shown.length)%shown.length;var p=shown[idx];playVideo(p.video,clsFor(p.category));show(p.title,p.description,[p.category,p.duration].filter(Boolean),p.role,false,shown.length>1)}
+function openProject(i){idx=(i+shown.length)%shown.length;var p=shown[idx];playVideo(p.video,clsFor(p.category),p.ratio);show(p.title,p.description,[p.category,p.duration].filter(Boolean),p.role,false,shown.length>1)}
 function openReel(){var r=S.showreel||{};playVideo(r.video,'t1');show(r.title||'Showreel',r.description,[r.duration].filter(Boolean),'',false,false)}
 $('#prev').onclick=function(){openProject(idx-1)};$('#next').onclick=function(){openProject(idx+1)};
 $('#close').onclick=function(){dlg.close()};$('#go').onclick=function(){dlg.close()};
