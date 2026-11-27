@@ -13,8 +13,7 @@
 window.SITE = {
   name: "Uditya Pratim Das",
   role: "Video Editor",
-  intro: "Professional video editor shaping raw footage into clear, gripping visual stories through precise cuts, rhythm, colour and sound. Commercials, reels, cinematic edits, talking-head videos and wedding films.",
-
+  intro: "A video editor driven by curiosity about filmmaking. I look beyond the footage, focusing on storytelling, composition, pacing and sound to create edits that keep people watching.",
   contact: {
     phone: { display: "+91 60024 92649", href: "+916002492649" },   // digits with country code, no spaces
     whatsapp: { display: "+91 80116 64235", number: "918011664235" },   // digits with country code, no + or spaces
