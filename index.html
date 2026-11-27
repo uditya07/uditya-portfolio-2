@@ -108,13 +108,13 @@ dialog[open]{animation:pop .5s cubic-bezier(.3,1.5,.5,1)}
 .bar::after{content:"";position:absolute;inset:0;background:#FFE94A;border:1px solid #000;border-radius:9px;transform-origin:left;animation:fill 6s linear infinite}
 @keyframes fill{from{transform:scaleX(0)}}
 
-.i.info{
-  padding:1.2rem 1.6rem 1.6rem;
+dialog .info{
+  padding:1.2rem 1.6rem 1.6rem !important;
   width:100%;
   box-sizing:border-box;
   min-width:0;
+  text-align:left;
 }
-
 .info h3,.info p{
   white-space:normal;
   overflow-wrap:anywhere;
