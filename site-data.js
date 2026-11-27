@@ -71,7 +71,7 @@ window.SITE = {
     { label: "showreel", title: "Showreel", text: "Watch a quick cut of my best work.", chips: ["Best of"], action: "showreel" },
     { label: "services", image: "", title: "What I edit", text: "I work on different types of content, from short-form social media videos to commercials, cinematic edits and talking-head videos. Each project gets its own style and approach.", chips: ["Commercials", "Talking Head Videos", "Cinematic Edits"] },
     { label: "process", image: "", title: "How we work", text: "From understanding your idea to delivering the final video, I keep the process simple and straightforward.", chips: ["Brief", "Editing", "Feedback", "Delivery"] },
-    { label: "tools", image: "", title: "Tools", text: "The software behind my edits.", chips: ["DaVinci Resolve", "CapCut", "Claude" "Canva"] },
+    { label: "tools", image: "", title: "Tools", text: "The software behind my edits.", chips: ["DaVinci Resolve", "CapCut", "Claude", "Canva"] },
     { label: "hello", image: "", title: "Work with me", text: "Have a project in mind? I'm open to working with creators, businesses and brands. Let's discuss your idea and see what we can create together.", chips: ["udityapratimdas@gmail.com", "ig- @b2k.editzzz", "6002492649"], action: "contact" }
   ]
 };
