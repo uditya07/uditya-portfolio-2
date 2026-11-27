@@ -45,19 +45,19 @@ window.SITE = {
   projects: [
     { title: "Commercial project title (COMMERCIAL)", category: "Commercials",
       description: "(placeholder) Describe the project in one or two sentences: the goal, the story and what you edited.",
-      role: "(placeholder) e.g. Editor, Colourist", video: "", thumb: "", duration: "" },
+      role: "Editor, Colourist", video: "https://drive.google.com/file/d/1GxNRwWdVEwAJBboRJ9cU5i5qhEPnH07L/view?usp=drive_link", thumb: "", duration: "" },
     { title: "Reel project title (SOCIAL MEDIA)", category: "Reels",
       description: "(placeholder) Describe the project in one or two sentences.",
-      role: "(placeholder) e.g. Editor, Motion titles", video: "", thumb: "", duration: "" },
+      role: "Editor", video: "https://drive.google.com/file/d/1RJYIJBgIBkYMxc21M9ZMt9e2adAgKIL8/view?usp=sharing", thumb: "", duration: "" },
     { title: "Cinematic edit title (CINEMATIC)", category: "Cinematic Edits",
       description: "(placeholder) Describe the project in one or two sentences.",
-      role: "(placeholder) e.g. Editor, Colour grade", video: "", thumb: "", duration: "" },
+      role: "Editor, Colour grade", video: "https://drive.google.com/file/d/1CaEgnjYyRpL9fZNrNR61RLHH1-1IDLIU/view?usp=sharing", thumb: "", duration: "" },
     { title: "Talking head project title (CONTENT CREATOR)", category: "Talking Head Videos",
       description: "(placeholder) Describe the project in one or two sentences.",
-      role: "(placeholder) e.g. Editor, Sound clean-up", video: "", thumb: "", duration: "" },
+      role: "Editor", video: "https://drive.google.com/file/d/1IGck325Y5oEN4psY-Lse4IpsDRIMH3e0/view?usp=sharing", thumb: "", duration: "" },
     { title: "Wedding film title (WEDDING)", category: "Wedding Films",
       description: "(placeholder) Describe the film in one or two sentences.",
-      role: "(placeholder) e.g. Editor, Storyteller", video: "", thumb: "", duration: "" }
+      role: "Editor, Colourist", video: "https://drive.google.com/file/d/1y0IgACwykrP-T1-3XVvZe8YQYGEtHSxG/view?usp=sharing", thumb: "", duration: "" }
   ],
 
   /* The six clips on the homepage timeline. Keep six entries, in this order.
