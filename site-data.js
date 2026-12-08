@@ -45,27 +45,27 @@ window.SITE = {
 projects: [
     { title: "SB GOLD jewellery (COMMERCIAL)", category: "Commercials",
       ratio: "9:16",
-      description: "(sb gold) Describe the project in one or two sentences: the goal, the story and what you edited.",
+      description: "(sb gold) I color graded the footage, and mantained visual hierarchy and typography.",
       role: "Editor, Colourist", video: "https://drive.google.com/file/d/1GxNRwWdVEwAJBboRJ9cU5i5qhEPnH07L/view?usp=drive_link", thumb: "", duration: "" },
 
     { title: "Meghdoot cinemas (SOCIAL MEDIA)", category: "Reels",
       ratio: "9:16",
-      description: "(meghdoot) Describe the project in one or two sentences.",
+      description: "(meghdoot) Did the color grading and tried maintaining the storyline with a hook, also did masking for double appearance.",
       role: "Editor", video: "https://drive.google.com/file/d/1RJYIJBgIBkYMxc21M9ZMt9e2adAgKIL8/view?usp=sharing", thumb: "", duration: "" },
 
     { title: "Cinematic event glimpse (CINEMATIC)", category: "Cinematic Edits",
       ratio: "9:16",
-      description: "(uniqway) Describe the project in one or two sentences.",
+      description: "(uniqway) Gave a flashy and rapid hook with appropriate color grading, with cinematic style.",
       role: "Editor, Colour grade", video: "https://drive.google.com/file/d/1CaEgnjYyRpL9fZNrNR61RLHH1-1IDLIU/view?usp=sharing", thumb: "", duration: "" },
 
     { title: "Tattoo Edit (CONTENT CREATOR)", category: "Talking Head Videos",
       ratio: "9:16",
-      description: "( akaash tattooes ) Describe the project in one or two sentences.",
+      description: "( akaash tattooes ) Added the perfect hook and with suitable graphics with hierarchial captions.",
       role: "Editor", video: "https://drive.google.com/file/d/1IGck325Y5oEN4psY-Lse4IpsDRIMH3e0/view?usp=sharing", thumb: "", duration: "" },
 
     { title: "Pre Wedding Film (WEDDING)", category: "Wedding Films",
       ratio: "16:9",
-      description: "(pre wedding film) Describe the film in one or two sentences.",
+      description: "(pre wedding film) This was a pre wedding footage. I did the color grading, transitions, masking  maintaining the storyline.",
       role: "Editor, Colourist", video: "https://drive.google.com/file/d/1y0IgACwykrP-T1-3XVvZe8YQYGEtHSxG/view?usp=sharing", thumb: "", duration: "" }
   ],
   /* The six clips on the homepage timeline. Keep six entries, in this order.
