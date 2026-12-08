@@ -60,7 +60,7 @@ projects: [
 
     { title: "Tattoo Edit (CONTENT CREATOR)", category: "Talking Head Videos",
       ratio: "9:16",
-      description: "(akaash tattooes) Describe the project in one or two sentences.",
+      description: "( akaash tattooes ) Describe the project in one or two sentences.",
       role: "Editor", video: "https://drive.google.com/file/d/1IGck325Y5oEN4psY-Lse4IpsDRIMH3e0/view?usp=sharing", thumb: "", duration: "" },
 
     { title: "Pre Wedding Film (WEDDING)", category: "Wedding Films",
