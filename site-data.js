@@ -74,7 +74,7 @@ projects: [
      Leave both empty and a simple decorative graphic is shown instead.
      Best image shape: portrait 9:16 (for example 1080 x 1920). */
   timeline: [
-    { label: "about", image: "https://drive.google.com/file/d/1IejDRXQYvISBhssus90fQE137rzWUdNN/view?usp=drive_link", title: "About me", text: "Hi myself Uditya , a 18 year old video editor.I started editing out of curiousity now can't watch a movie splitting it into - cinematography, storyline, pacing, color grading and composition.", chips: ["Storytelling", "Pacing", "Clean cuts"] },
+    { label: "about", image: "https://drive.google.com/thumbnail?id=1IejDRXQYvISBhssus90fQE137rzWUdNN&sz=w1600", title: "About me", text: "Hi myself Uditya , a 18 year old video editor.I started editing out of curiousity now can't watch a movie splitting it into - cinematography, storyline, pacing, color grading and composition.", chips: ["Storytelling", "Pacing", "Clean cuts"] },
     { label: "showreel", title: "Showreel", text: "Watch a quick cut of my best work.", chips: ["Best of"], action: "showreel" },
     { label: "services", image: "", title: "What I edit", text: "I work on different types of content, from short-form social media videos to commercials, cinematic edits and talking-head videos. Each project gets its own style and approach.", chips: ["Commercials", "Talking Head Videos", "Cinematic Edits"] },
     { label: "process", image: "", title: "How we work", text: "From understanding your idea to delivering the final video, I keep the process simple and straightforward.", chips: ["Brief", "Editing", "Feedback", "Delivery"] },
