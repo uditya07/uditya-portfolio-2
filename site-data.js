@@ -46,27 +46,27 @@ projects: [
     { title: "SB GOLD jewellery (COMMERCIAL)", category: "Commercials",
       ratio: "9:16",
       description: "(sb gold) I color graded the footage, and mantained visual hierarchy and typography.",
-      role: "Editor, Colourist", video: "https://drive.google.com/file/d/1GxNRwWdVEwAJBboRJ9cU5i5qhEPnH07L/view?usp=drive_link", thumb: "https://drive.google.com/thumbnail?id=1v0PVh0Y6Pd7tmI5LZcQtkFyYwojFZoHY&sz=w1600", duration: "" },
+      role: "Editor, Colourist", video: "https://drive.google.com/file/d/1GxNRwWdVEwAJBboRJ9cU5i5qhEPnH07L/view?usp=drive_link", thumb: "https://drive.google.com/thumbnail?id=1v0PVh0Y6Pd7tmI5LZcQtkFyYwojFZoHY&sz=w1600", duration: "00:52" },
 
     { title: "Meghdoot cinemas (SOCIAL MEDIA)", category: "Reels",
       ratio: "9:16",
       description: "(meghdoot) Did the color grading and tried maintaining the storyline with a hook, also did masking for double appearance.",
-      role: "Editor", video: "https://drive.google.com/file/d/1RJYIJBgIBkYMxc21M9ZMt9e2adAgKIL8/view?usp=sharing", thumb: "https://drive.google.com/thumbnail?id=13NLSEx7BYGu021dMYmfnDxiA0FboOkiz&sz=w1600", duration: "" },
+      role: "Editor", video: "https://drive.google.com/file/d/1RJYIJBgIBkYMxc21M9ZMt9e2adAgKIL8/view?usp=sharing", thumb: "https://drive.google.com/thumbnail?id=13NLSEx7BYGu021dMYmfnDxiA0FboOkiz&sz=w1600", duration: "00:52" },
 
     { title: "Cinematic event glimpse (CINEMATIC)", category: "Cinematic Edits",
       ratio: "9:16",
       description: "(uniqway) Gave a flashy and rapid hook with appropriate color grading, with cinematic style.",
-      role: "Editor, Colour grade", video: "https://drive.google.com/file/d/1CaEgnjYyRpL9fZNrNR61RLHH1-1IDLIU/view?usp=sharing", thumb: "https://drive.google.com/thumbnail?id=1Ldb0oANP5C1y9h27vhy5U8GiIGr3YYgR&sz=w1600", duration: "" },
+      role: "Editor, Colour grade", video: "https://drive.google.com/file/d/1CaEgnjYyRpL9fZNrNR61RLHH1-1IDLIU/view?usp=sharing", thumb: "https://drive.google.com/thumbnail?id=1Ldb0oANP5C1y9h27vhy5U8GiIGr3YYgR&sz=w1600", duration: "00:29" },
 
     { title: "Tattoo Edit (CONTENT CREATOR)", category: "Talking Head Videos",
       ratio: "9:16",
       description: "( akaash tattooes ) Added the perfect hook and with suitable graphics with hierarchial captions.",
-      role: "Editor", video: "https://drive.google.com/file/d/1IGck325Y5oEN4psY-Lse4IpsDRIMH3e0/view?usp=sharing", thumb: "https://drive.google.com/thumbnail?id=1riDZTtAEFqQnUHMPJ_jpjcuWPDMyf5sV&sz=w1600", duration: "" },
+      role: "Editor", video: "https://drive.google.com/file/d/1IGck325Y5oEN4psY-Lse4IpsDRIMH3e0/view?usp=sharing", thumb: "https://drive.google.com/thumbnail?id=1riDZTtAEFqQnUHMPJ_jpjcuWPDMyf5sV&sz=w1600", duration: "1:29" },
 
     { title: "Pre Wedding Film (WEDDING)", category: "Wedding Films",
       ratio: "16:9",
       description: "(pre wedding film) This was a pre wedding footage. I did the color grading, transitions, masking  maintaining the storyline.",
-      role: "Editor, Colourist", video: "https://drive.google.com/file/d/1y0IgACwykrP-T1-3XVvZe8YQYGEtHSxG/view?usp=sharing", thumb: "https://drive.google.com/thumbnail?id=1X7UD7b2uOnxdUu49wPoYcW4q8Bf87xNj&sz=w1600", duration: "" }
+      role: "Editor, Colourist", video: "https://drive.google.com/file/d/1y0IgACwykrP-T1-3XVvZe8YQYGEtHSxG/view?usp=sharing", thumb: "https://drive.google.com/thumbnail?id=1X7UD7b2uOnxdUu49wPoYcW4q8Bf87xNj&sz=w1600", duration: "1:42" }
   ],
   /* The six clips on the homepage timeline. Keep six entries, in this order.
      Each popup has a picture area at the top. To fill it, put a link or file path
