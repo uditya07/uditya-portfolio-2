@@ -36,7 +36,7 @@ window.SITE = {
     title: "Showreel",
     description: "(placeholder) A short cut of my best work.",
     video: "https://drive.google.com/file/d/1ugMZ5s0TGBFI19cUQTQLfHH0PWjYAmEz/preview",       // paste your showreel link here
-    thumb: "",       // optional image link
+    thumb: "https://drive.google.com/thumbnail?id=1PsbV4PY8CQs1byPHmKgRjmQzgXp3rTvm&sz=w1600",       // optional image link
     duration: ""     // e.g. "1:00"
   },
 
